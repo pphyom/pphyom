@@ -29,7 +29,7 @@ I am passionate about using technology to solve complex, real-world problems and
 
 - Social Network: [LinkedIn](https://www.linkedin.com/in/pyaephyomaung/)
 - E-mail: pphyo.m@gmail.com
-- Resume: [PDF](https://drive.google.com/file/d/19jHoF4NlJKKG7YDefGjvItXjut7oVxw8/view?usp=sharing)
+- Resume: [PDF](https://drive.google.com/file/d/1Y9IeLbux9PCSOOYwh_FTgHUKDLKZHYYS/view?usp=sharing)
 
 <!--
 **pphyom/pphyom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
