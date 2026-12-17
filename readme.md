@@ -4,7 +4,7 @@
 
 Former Production engineer with hands-on experience in server functional testing, debugging, and Python test automation at a Fortune 500 server manufacturer, including leading a testing team to deliver enterprise servers on schedule. 
 
-Now runs Vertex 101, a software studio building game-development tools through AI-assisted development: planning each product, directing an AI coding agent (Claude Code), and testing every feature with CI on local machines and cloud and manual checks. Pursuing an M.S. in Information Technology (3.44 GPA); Oracle Cloud Infrastructure Generative AI Certified Professional.
+Now runs [Vertex 101](https://vertex101studio.com), a software studio building game-development tools through AI-assisted development: planning each product, directing an AI coding agent (Claude Code), and testing every feature with CI on local machines and cloud and manual checks. Pursuing an M.S. in Information Technology (3.44 GPA); Oracle Cloud Infrastructure Generative AI Certified Professional.
 
 
 ## 📫 How to reach me: ...
