@@ -11,7 +11,7 @@ Now runs [Vertex 101](https://vertex101studio.com), a software studio building g
 
 - Social Network: [LinkedIn](https://www.linkedin.com/in/pyaephyomaung/)
 - E-mail: pphyo.m@gmail.com
-- Resume: [PDF](https://drive.google.com/file/d/1AgIy6j88Cbw8dIY7tXTFu_hQXI79x2EO/view?usp=sharing)
+- Resume: [PDF](https://drive.google.com/file/d/1OkfxpX9WKk-uOUlrmE7Dt98uVfDGp5cU/view?usp=sharing)
 
 <!--
 **pphyom/pphyom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
